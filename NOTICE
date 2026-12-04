@@ -1,0 +1,19 @@
+VIctory-NVIDIA-modest
+Copyright (C) 2026 VIZON-6K (GitHub: supertela)
+
+This is a modified version of VIctory-NVIDIA (build 2026.11.30.03), itself built
+from many projects; their authors keep the copyright of their work, as the
+README's credits say.
+
+Changes in this fork, by VIZON-6K (see docs/modest-rig-findings.md):
+- the modest-rig profile of scripts/play-rig.ps1 and its section in
+  docs/rig-launcher.md;
+- the DirectStorage disk gate, crates/victory-hle/src/modules/dstorage/disk_gate.rs,
+  and its use in crates/victory-hle/src/modules/dstorage.rs;
+- docs/modest-rig-findings.md.
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. It is distributed WITHOUT ANY WARRANTY; see the LICENSE file for the
+full text.
