@@ -11,13 +11,13 @@ jogo: é preciso ter a sua própria cópia. Nada aqui tem ligação com o desenv
 | **FULL** (`vAAAA.MM.DD-full`) | placas melhores e placas AMD: gráficos completos |
 | **LITE** (`vAAAA.MM.DD-lite`) | PC modesto (GTX 1660 / 6 GB): perfil gráfico mínimo já ligado |
 
-Baixe o zip da versão na página [Releases](../../releases), extraia e abra:
-- `Play-MyRig.cmd` em placa NVIDIA;
-- `Play-AMD.cmd` em placa AMD.
+Baixe o zip da versão na página [Releases](../../releases), extraia e abra o **`VIZON-X.exe`**: ele mostra
+o botão JOGAR, as informações do seu PC (com alertas), os logs e as atualizações. NVIDIA ou AMD é detectado
+sozinho. Sem o inicializador, `Play-MyRig.cmd` (NVIDIA) e `Play-AMD.cmd` (AMD) fazem o mesmo pelo terminal.
 
 ## Atualização automática
 
-Ao abrir, o launcher confere aqui se há uma versão mais nova **do mesmo canal** (FULL ou LITE) e pergunta se
+Ao abrir, o inicializador confere aqui se há uma versão mais nova **do mesmo canal** (FULL ou LITE) e pergunta se
 quer instalar. Seus saves, ajustes, logs e cache de shaders ficam na pasta de dados (`%LOCALAPPDATA%\victory`)
 e não são tocados. `-NoUpdate` desliga a verificação.
 
